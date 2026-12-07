@@ -1,0 +1,5 @@
+torch>=2.6
+transformers>=4.37.2,<5
+safetensors>=0.4.3
+pandas>=1.5
+scikit-learn>=1.2
